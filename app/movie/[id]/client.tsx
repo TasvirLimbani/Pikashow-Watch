@@ -61,6 +61,8 @@ export default function MovieDetailPage() {
   const params = useParams()
   const searchParams = useSearchParams()
   const id = params.id as string
+
+
   const type = (searchParams.get("type") || "movie") as "movie" | "tv"
   const { user } = useAuth()
 
@@ -213,19 +215,20 @@ export default function MovieDetailPage() {
                 className="bg-primary hover:bg-primary/90 text-white gap-2 hover-lift transition-all duration-300"
                 onClick={() => {
                   if (type === "movie") {
-                    window.open(
-                      "https://otieu.com/4/10402681",
-                      "_blank",
-                      "noopener,noreferrer"
-                    )
-                    window.location.href = `/player?type=movie&id=${encodeURIComponent(id)}`
+                    // window.open(
+                    //   "https://otieu.com/4/10402681",
+                    //   "_blank",
+                    //   "noopener,noreferrer"
+                    // )
+                    window.location.href = `http://pikashowgames.soon.it/player/index.html?type=movie&id=${encodeURIComponent(id)}`
+                    // window.location.href = `https://yourdomain.com/index.html?type=${type}&id=${encodeURIComponent(id)}`
                   } else {
-                    window.open(
-                      "https://otieu.com/4/10402681",
-                      "_blank",
-                      "noopener,noreferrer"
-                    )
-                    window.location.href = `/player?type=tv&id=${encodeURIComponent(id)}`
+                    // window.open(
+                    //   "https://otieu.com/4/10402681",
+                    //   "_blank",
+                    //   "noopener,noreferrer"
+                    // )
+                    window.location.href = `http://pikashowgames.soon.it/player/index.html?type=tv&id=${encodeURIComponent(id)}`
                   }
                 }}
               >

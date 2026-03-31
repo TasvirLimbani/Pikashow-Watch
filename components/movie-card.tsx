@@ -19,11 +19,11 @@ export function MovieCard({ movie, type = "movie" }: MovieCardProps) {
 
   const handleClick = () => {
     // open ad first
-    window.open(
-      "https://otieu.com/4/10402681",
-      "_blank",
-      "noopener,noreferrer"
-    )
+    // window.open(
+    //   "https://otieu.com/4/10402681",
+    //   "_blank",
+    //   "noopener,noreferrer"
+    // )
 
     // then navigate
     router.push(href)

@@ -15,34 +15,34 @@ export default function AdblockDetector({
     const [blocked, setBlocked] = useState(false);
     const [dismissed, setDismissed] = useState(false);
 
-    // useEffect(() => {
-    //     const handleContextMenu = (e: { preventDefault: () => any; }) => e.preventDefault();
+    useEffect(() => {
+        const handleContextMenu = (e: { preventDefault: () => any; }) => e.preventDefault();
     
-    //     const handleKeyDown = (e: { key: string; preventDefault: () => void; ctrlKey: any; shiftKey: any; }) => {
-    //       // Block F12
-    //       if (e.key === "F12") {
-    //         e.preventDefault();
-    //       }
+        const handleKeyDown = (e: { key: string; preventDefault: () => void; ctrlKey: any; shiftKey: any; }) => {
+          // Block F12
+          if (e.key === "F12") {
+            e.preventDefault();
+          }
     
-    //       // Block Ctrl + Shift + (I, J, C)
-    //       if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
-    //         e.preventDefault();
-    //       }
+          // Block Ctrl + Shift + (I, J, C)
+          if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+            e.preventDefault();
+          }
     
-    //       // Block Ctrl + U
-    //       if (e.ctrlKey && e.key === "U") {
-    //         e.preventDefault();
-    //       }
-    //     };
+          // Block Ctrl + U
+          if (e.ctrlKey && e.key === "U") {
+            e.preventDefault();
+          }
+        };
     
-    //     document.addEventListener("contextmenu", handleContextMenu);
-    //     document.addEventListener("keydown", handleKeyDown);
+        document.addEventListener("contextmenu", handleContextMenu);
+        document.addEventListener("keydown", handleKeyDown);
     
-    //     return () => {
-    //       document.removeEventListener("contextmenu", handleContextMenu);
-    //       document.removeEventListener("keydown", handleKeyDown);
-    //     };
-    //   }, []);
+        return () => {
+          document.removeEventListener("contextmenu", handleContextMenu);
+          document.removeEventListener("keydown", handleKeyDown);
+        };
+      }, []);
     
     
     // Load dismissed state safely (client only)

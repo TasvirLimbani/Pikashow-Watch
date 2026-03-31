@@ -49,11 +49,11 @@ export function HeroCarousel() {
 
   const current = movies[currentIndex]
   const handleClick = (href: string) => {
-    window.open(
-      "https://otieu.com/4/10402681",
-      "_blank",
-      "noopener,noreferrer"
-    )
+    // window.open(
+    //   "https://otieu.com/4/10402681",
+    //   "_blank",
+    //   "noopener,noreferrer"
+    // )
 
     router.push(href)
   }
